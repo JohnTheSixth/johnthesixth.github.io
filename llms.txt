@@ -1,0 +1,31 @@
+# John Burge
+
+> I work where stories meet the systems that deliver them.
+
+I'm Lead Software Engineer at Aceable, where I use the latest AI tools and techniques to build learning platform features that are a delight to use. Over a decade in software, and nearly a decade in digital media before that: two fields, two upheavals, from download to streaming and now to agentic coding.
+
+## Work
+
+- [Aceable](https://burge.io/work/aceable.md): Lead Software Engineer, 2018–Present. Eight years as a core engineer on the API behind a regulated, multi-brand learning platform. Lately I build the agent tooling the whole team works with.
+- [OwnLocal](https://burge.io/work/ownlocal.md): Software Engineer, 2016–2018. Owned billing for a startup turning newspaper print ads into digital campaigns, and tracked down revenue it was failing to collect.
+- [Wikibuy](https://burge.io/work/wikibuy.md): Operations Specialist, 2015–2016. Joined one of the first browser shopping engines in operations and started writing its production pricing scripts.
+- [Sony](https://burge.io/work/sony.md): Encoding Operations Supervisor, 2009–2015. Encoded the PlayStation Network video catalog as the service went global, then led delivery of PlayStation’s first original series.
+- [SyncCast / Technicolor](https://burge.io/work/technicolor.md): Media Content Team Lead, 2006–2008. On the launch teams for the first video stores on game consoles: Xbox Live in 2006 and PlayStation in 2008.
+
+## Projects
+
+- [agent-builder](https://github.com/JohnTheSixth/agent-builder) (AI workflows): My skill repository for coding agents, on GitHub.
+- [Western Civilization as Dialogue, Not Rupture, with the Past](https://providencemag.com/2026/05/western-civilization-as-dialogue-not-rupture-with-the-past/) (Nonfiction): Providence Magazine, May 2026
+- Hunters and Hunted (Fiction): Havok Magazine
+- Sweet Success (Fiction): Havok Magazine
+
+## Education
+
+- 2014: General Assembly, Web Development in Ruby on Rails
+- 2012: Talbot School of Theology, M.A., Philosophy of Religion and Ethics
+- 2006: Biola University, B.A., Film/Television/Radio, summa cum laude
+
+## Optional
+
+- [GitHub](https://github.com/JohnTheSixth)
+- [LinkedIn](https://www.linkedin.com/in/johnburge)
